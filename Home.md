@@ -1,2 +1,2 @@
-Logic Level Diagram of the bit-slice:
+Welcome to FPLA Wiki
 
